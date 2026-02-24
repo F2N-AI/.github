@@ -1,31 +1,31 @@
 # 🚀 F2N | Software House - Reggio Emilia
 
-Benvenuti nel repository GitHub ufficiale di **F2N**. 
-Siamo una Software House con sede a Reggio Emilia, guidata dall'innovazione e specializzata in **Sviluppo Web, Intelligenza Artificiale e Infrastrutture IT**. 
+Welcome to the official GitHub repository of **F2N**.
+We are a Software House based in Reggio Emilia, driven by innovation and specialized in **Web Development, Artificial Intelligence, and IT Infrastructure**.
 
-Trasformiamo idee complesse in soluzioni digitali scalabili, sicure e all'avanguardia.
+We turn complex ideas into scalable, secure, and cutting-edge digital solutions.
 
-## 🌐 Chi Siamo
+## 🌐 Who We Are
 
-In F2N crediamo che la tecnologia debba essere un abilitatore di business. Il nostro team progetta e sviluppa software su misura per aziende che vogliono innovare e ottimizzare i propri processi.
+At F2N, we believe technology should be a business enabler. Our team designs and develops custom software for companies that want to innovate and optimize their processes.
 
-I nostri pilastri tecnologici:
-- 💻 **Web Development:** Applicazioni web moderne, performanti e responsive (Frontend & Backend).
-- 🤖 **Artificial Intelligence:** Integrazione di modelli di Machine Learning, NLP e AI generativa per automatizzare e potenziare il business.
-- ☁️ **IT Infrastructure:** Progettazione, deployment e gestione di infrastrutture Cloud e architetture di rete sicure e scalabili.
+Our technology pillars:
+- 💻 **Web Development:** Modern, high-performance, and responsive web applications (Frontend & Backend).
+- 🤖 **Artificial Intelligence:** Integration of Machine Learning, NLP, and generative AI models to automate and enhance business operations.
+- ☁️ **IT Infrastructure:** Design, deployment, and management of secure and scalable Cloud infrastructures and network architectures.
 
-## 🛠 Le Nostre Competenze
+## 🛠 Our Expertise
 
-Costruiamo le nostre soluzioni utilizzando gli stack tecnologici più moderni e affidabili del settore per garantire il massimo livello di performance. Abbracciamo le metodologie DevOps, i container (Docker/Kubernetes) e il cloud computing.
+We build our solutions using the most modern and reliable technology stacks in the industry to ensure the highest level of performance. We embrace DevOps methodologies, containers (Docker/Kubernetes), and cloud computing.
 
-## 🤝 Lavora con noi / Contatti
+## 🤝 Work With Us / Contact
 
-Sei interessato a scoprire come possiamo aiutare la tua azienda o vuoi collaborare con noi? 
+Interested in finding out how we can help your company, or want to collaborate with us?
 
-- 🌍 **Sito Web:** [https://f2n.dev](https://f2n.dev)
-- 📍 **Sede:** Reggio Emilia, Italia
+- 🌍 **Website:** [https://f2n.dev](https://f2n.dev)
+- 📍 **Headquarters:** Reggio Emilia, Italy
 
-*Se trovi un problema nei nostri progetti open source, sentiti libero di aprire una **Issue** o inviare una **Pull Request** nei rispettivi repository!*
+*If you find an issue in our open source projects, feel free to open an **Issue** or submit a **Pull Request** in the respective repositories!*
 
 ---
-*© Copyright F2N Software House. Tutti i diritti riservati.*
+*© Copyright F2N Software House. All rights reserved.*
